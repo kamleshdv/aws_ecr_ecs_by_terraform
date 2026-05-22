@@ -1,0 +1,50 @@
+# Node Modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Variables
+.env
+.env.*
+
+# Terraform
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/*.tfstate
+terraform/*.tfstate.backup
+
+# Docker
+*.tar
+
+# Coverage
+coverage/
+
+# Build Files
+dist/
+build/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+
+# Jenkins
+.jenkins/
+
+# Kubernetes Secrets
+k8s/secrets.yaml
+
+# Temporary Files
+tmp/
+temp/
+
+# Package Lock Backup
+package-lock.json.bak
